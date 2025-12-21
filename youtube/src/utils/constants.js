@@ -8,3 +8,4 @@ export const YOUTUBE_IFRAME="https://www.youtube.com/embed/"
 export const CHANNEL_DETAILS_BY_CHANNEL_ID="https://youtube.googleapis.com/youtube/v3/channels?part=snippet%2CcontentDetails%2Cstatistics&key="+GOOGLE_API_KEY+"&id="
 export const YOUTUBE_SUGGGESTED_VIDEO="https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2CcontentDetails%2Cstatistics&chart=mostPopular&maxResults=6&regionCode=IN&key="+GOOGLE_API_KEY
 export const YOUTUBE_SEARCH_API="https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&q="
+export const OFFSET_LIVE_CHAT=10

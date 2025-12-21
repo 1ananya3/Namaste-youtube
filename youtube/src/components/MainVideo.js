@@ -5,7 +5,7 @@ import { data,  useSearchParams } from "react-router-dom"
 import { VIDEO_DETAILS_BY_ID, YOUTUBE_IFRAME } from "../utils/constants"
 import YoutuberCard from "./YoutuberCard"
 import Subscribers from "./Subscribers"
-import CommentsCotainer from "./CommentsContainer"
+import CommentsContainer from "./CommentsContainer"
 
 const MainVideo = () => {
     const [videoData, setVideoData] = useState(null)
@@ -51,7 +51,7 @@ const MainVideo = () => {
                     <button className="bg-gray-100 rounded-full px-5 py-2 mx-2">⬇ Download</button>
                 </div>
             </div>
-            <CommentsCotainer/>
+            <CommentsContainer/>
         </div>
     )
 }

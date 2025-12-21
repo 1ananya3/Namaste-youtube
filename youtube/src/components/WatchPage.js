@@ -1,12 +1,16 @@
 
+import LiveChat from "./LiveChat"
 import MainVideo from "./MainVideo"
 import Suggestions from "./Suggestions"
 
 const WatchPage = () => {
     return (
-       <div className="flex w-screen mt-5">
+       <div className="flex w-full mt-5">
         <MainVideo/>
-        <Suggestions/>
+            <LiveChat/>
+        <div className="flex flex-col">
+        {/* <Suggestions/> */}
+        </div>
        </div>
     )
 }
