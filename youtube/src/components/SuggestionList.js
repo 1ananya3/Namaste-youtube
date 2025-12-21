@@ -18,7 +18,8 @@ const SuggestionList=()=>{
     return(
         <div className="overflow-x-hidden">
             {/* <Link to={"/watch/v="+suggestedData?.id}><SuggestionCard info={suggestedData?.[0]}/></Link> */}
-            {suggestedData.map((suggestedVideo)=><Link to={"/watch/v="+suggestedVideo?.id}><SuggestionCard key={suggestedVideo?.id} info={suggestedVideo}/></Link>)}
+            {suggestedData.map((suggestedVideo)=><Link to={"/watch?v="+suggestedVideo?.id}><SuggestionCard key={suggestedVideo?.id} 
+            info={suggestedVideo}/></Link>)}
         </div>
     )
 }

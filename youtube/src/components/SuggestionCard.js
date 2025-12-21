@@ -1,6 +1,3 @@
-import { useEffect } from "react"
-
-
 const SuggestionCard = ({ info }) => {
   console.log(info)
   if (!info) return

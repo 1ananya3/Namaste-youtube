@@ -18,7 +18,7 @@ const MainVideo = () => {
         const data = await (await fetch(VIDEO_DETAILS_BY_ID + params.get("v"))).json()
         setVideoData(data?.items[0])
     }
-    
+
     if (!data) return;
     return (
         <div className="w-2/3 px-8">
@@ -42,7 +42,8 @@ const MainVideo = () => {
                 </div>
                 <div className="flex flex-row">
                     <div className="mx-2">
-                        <button className="bg-gray-100 rounded-l-full px-5 py-2 border-gray-400 border-solid border ">👍 {videoData?.statistics?.likeCount}</button>
+                        <button className="bg-gray-100 rounded-l-full px-5 py-2 border-gray-400 border-solid border ">
+                            👍 {videoData?.statistics?.likeCount}</button>
                         <button className="bg-gray-100 rounded-r-full px-5 py-2 border-gray-400 border">👎</button>
                     </div>
                     <button className="bg-gray-100 rounded-full px-5 py-2 mx-2">Share</button>
